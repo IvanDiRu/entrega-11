@@ -1,0 +1,19 @@
+{
+  "name": "laboratorio-regex",
+  "version": "1.0.0",
+  "description": "Proyecto de laboratorio de expresiones regulares: IBAN y extracción de imágenes",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "lite-server"
+  },
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {
+    "ibantools": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.6",
+    "lite-server": "^2.6.1"
+  }
+}
